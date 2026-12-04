@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Screen recording",
+    "description": "Hands screen recording to the agent: the Screen recording sidebar page explains the flow, and the screen-recording skill captures the whole screen, a region, or one window to an MP4 in the current workspace with ffmpeg. Ten seconds by default, ten minutes at most, without system audio."
+  }
+}

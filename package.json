@@ -1,0 +1,31 @@
+{
+  "name": "@local/dsh-screen-recorder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Screen recording for the agent: a `screen-recording` skill that captures the Windows desktop to an MP4 in the session workspace, plus a sidebar page explaining how to use it.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "scripts",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

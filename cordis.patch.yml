@@ -1,0 +1,3 @@
+- insert:
+    - id: screen-recorder
+      name: '@local/dsh-screen-recorder'
